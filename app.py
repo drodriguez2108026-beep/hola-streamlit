@@ -23,6 +23,18 @@ st.header("Mi lugar favorito: Stamford Bridge, Londres")
 lugar = pd.DataFrame({"lat": [51.4817], "lon": [-0.1910]})
 st.map(lugar, zoom=13)
 
+# Datos curiosos de Yucatán
+st.header("Tres datos curiosos de Yucatán")
+datos_curiosos = [
+    "🦖 En la costa de Yucatán, cerca de Chicxulub, está el cráter del asteroide "
+    "que hace unos 66 millones de años contribuyó a la extinción de los dinosaurios.",
+    "💧 Yucatán casi no tiene ríos en la superficie: el agua corre bajo tierra "
+    "y aflora en miles de cenotes.",
+    "🏛️ Chichén Itzá fue elegida en 2007 como una de las Nuevas Siete Maravillas del Mundo.",
+]
+for dato in datos_curiosos:
+    st.markdown(f"- {dato}")
+
 # 4. Botón de globos
 if st.button("¡Lanzar globos! 🎈"):
     st.balloons()
